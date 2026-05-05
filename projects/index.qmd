@@ -1,0 +1,26 @@
+---
+title: "Projects"
+listing:
+  contents:
+    - "*.qmd"
+  type: table
+  fields: [title, description, categories, date]
+  sort: "date desc"
+  categories: true
+---
+
+This page collects the lab's active and archived projects.
+
+Each project should link to:
+
+- the live app or output,
+- the GitHub repository,
+- related documentation or methodology notes.
+
+## Suggested Project Types
+
+- Shiny dashboard
+- Quarto report
+- R package
+- Dataset
+- Research prototype

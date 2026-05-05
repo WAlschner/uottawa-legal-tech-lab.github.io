@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+    - "projects/*.qmd"
+
+website:
+  title: "uOttawa Legal Tech Lab"
+  description: "Research tools, dashboards, and public-interest technology for legal systems."
+  site-url: https://walschner.github.io/uottawa-legal-tech-lab.github.io
+  repo-url: https://github.com/WAlschner/uottawa-legal-tech-lab.github.io
+  favicon: assets/images/legal-tech-lab-logo.svg
+  navbar:
+    pinned: true
+    logo: assets/images/legal-tech-lab-logo.svg
+    logo-alt: "uOttawa Legal Tech Lab"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects/index.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+    right:
+      - text: GitHub
+        href: https://github.com/WAlschner/uottawa-legal-tech-lab.github.io
+  page-footer:
+    left: "uOttawa Legal Tech Lab · University of Ottawa"
+    right:
+      - text: "GitHub"
+        href: https://github.com/WAlschner/uottawa-legal-tech-lab.github.io
+      - text: "uOttawa Profile"
+        href: https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/legal-tech-lab
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    link-external-newwindow: true
+    smooth-scroll: true

@@ -1,0 +1,31 @@
+---
+title: "Decoding the Supreme Court of Canada"
+description: "Legal data analytics project on Supreme Court of Canada decisions from 1975 to 2021."
+date: 2024-01-01
+categories: [courts, dataset, dashboard, supreme-court]
+project-status: Published
+source-page: https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/legal-tech-lab/decoding-supreme-court-canada
+dataset: https://borealisdata.ca
+dashboard: https://app.powerbi.com
+---
+
+## Overview
+
+This project studies the Supreme Court of Canada as a central institution in Canadian law and politics. It uses legal data analytics to examine more than 4,000 decisions from 1975 through 2021.
+
+The work contributed to the open-access edited volume *Decoding the Court: Legal Data Insights from the Supreme Court of Canada*, published by Routledge in 2024.
+
+## Outputs
+
+- [Project page at uOttawa](https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/legal-tech-lab/decoding-supreme-court-canada)
+- [Read the book](https://www.taylorfrancis.com/books/oa-edit/10.4324/9781003376613/decoding-court-wolfgang-alschner-vanessa-macdonnell-carissima-mathen)
+- [Access the dataset](https://borealisdata.ca)
+- [Browse the interactive dashboard](https://app.powerbi.com)
+
+## Team
+
+The project is led by Carissima Mathen, Wolfgang Alschner, and Vanessa MacDonnell.
+
+## Notes
+
+The dataset contains metadata for 4,142 Supreme Court of Canada decisions between 1975 and 2021, including information such as majority/dissent, outcome, appeal origin, word count, and subject matter.

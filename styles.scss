@@ -1,0 +1,113 @@
+/*-- scss:defaults --*/
+$primary: #2c313b;
+$secondary: #85b58c;
+$link-color: #4d6e96;
+$font-family-sans-serif: Roboto, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap");
+
+body {
+  color: #3a3a3a;
+  letter-spacing: 0;
+}
+
+.hero {
+  background: #2c313b;
+  color: #acbdba;
+  border-bottom: 5px solid #85b58c;
+  padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 5vw, 4rem);
+  margin-bottom: 2.5rem;
+}
+
+.hero-logo {
+  display: block;
+  width: min(520px, 90vw);
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: clamp(2.25rem, 5vw, 4.5rem);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  max-width: 760px;
+}
+
+.hero .btn {
+  margin-right: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.hero .btn-primary {
+  background-color: #85b58c;
+  border-color: #85b58c;
+  color: #1f242c;
+}
+
+.hero .btn-outline-secondary {
+  border-color: #acbdba;
+  color: #fff;
+}
+
+.hero .btn-outline-secondary:hover {
+  background-color: #acbdba;
+  color: #2c313b;
+}
+
+.navbar {
+  background-color: #2c313b;
+  border-bottom: 1px solid #3d4655;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #e9eeee;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #85b58c;
+}
+
+.navbar-logo {
+  max-height: 34px;
+  width: auto;
+}
+
+.quarto-title-banner {
+  background: #f5f8f7;
+  color: #2c313b;
+  border-bottom: 1px solid #dbe3ec;
+}
+
+h1,
+h2,
+h3 {
+  color: #626262;
+}
+
+a {
+  color: #4d6e96;
+}
+
+a:hover {
+  color: #d9886f;
+}
+
+.grid h3 {
+  margin-top: 0;
+}
+
+.page-footer {
+  background-color: #2c313b;
+  color: #acbdba;
+}
+
+.page-footer a {
+  color: #fff;
+}

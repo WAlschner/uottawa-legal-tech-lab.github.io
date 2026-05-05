@@ -1,0 +1,54 @@
+---
+title: "uOttawa Legal Tech Lab"
+description: "An umbrella website for legal technology research, tools, dashboards, and public-interest data projects."
+page-layout: full
+---
+
+::: {.hero}
+![](assets/images/legal-tech-lab-logo.svg){fig-alt="uOttawa Legal Tech Lab" .hero-logo}
+
+# uOttawa Legal Tech Lab
+
+We conduct legal technology research and build practical tools for studying legal texts, legal institutions, and access to justice.
+
+[Browse projects](projects/index.qmd){.btn .btn-primary}
+[uOttawa profile](https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/legal-tech-lab){.btn .btn-outline-secondary}
+:::
+
+The uOttawa Legal Tech Lab is an interdisciplinary collaboration between the Faculties of Law and Engineering at the University of Ottawa. Its work combines legal research, data science, natural language processing, and technology education.
+
+The lab's activities include research on legal text mining, automation of legal processes, legal technology education, partnerships with researchers and organizations, and support for student legal technology entrepreneurship.
+
+## Featured Projects
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+### Decoding the Supreme Court of Canada
+
+A legal data analytics project studying more than 4,000 Supreme Court of Canada decisions from 1975 through 2021.
+
+[View project](projects/decoding-supreme-court-canada.qmd)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Decoding the Ontario Court of Appeal
+
+A corpus and analytics project on Ontario Court of Appeal decisions from 2008 through 2021.
+
+[View project](projects/decoding-ontario-court-appeal.qmd)
+:::
+:::
+
+## How Projects Are Organized
+
+Most projects will have three parts:
+
+- a project page on this website,
+- a GitHub repository with code and documentation,
+- a live app, report, dataset, or other output.
+
+## Useful Links
+
+- [uOttawa Legal Tech Lab profile](https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/legal-tech-lab)
+- [Data Science for Lawyers](http://www.datascienceforlawyers.org/)
+- [uOttawa Centre for Law, Technology and Society](https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/centre-law-technology-society)

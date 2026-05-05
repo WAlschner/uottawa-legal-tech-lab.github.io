@@ -1,0 +1,28 @@
+---
+title: "About"
+---
+
+The uOttawa Legal Tech Lab is an interdisciplinary research lab at the University of Ottawa. It brings together law, engineering, data science, and natural language processing to study legal systems and build legal technology tools.
+
+## What We Build
+
+- Shiny dashboards and other interactive research tools
+- Quarto reports and explainers
+- R packages and reproducible workflows
+- Public datasets and documentation
+
+## Leadership
+
+- Lead: [Dr. Wolfgang Alschner](https://www.uottawa.ca/faculty-law/common-law/faculty/alschner-wolfgang), Faculty of Law, Common Law Section
+- Co-Lead: [Dr. Diana Inkpen](https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/directory/diana-inkpen), Faculty of Engineering, School of Electrical Engineering and Computer Science
+
+## Location
+
+Simard Hall, Room 326  
+60 University Private  
+Ottawa, ON, Canada
+
+## Online Resources
+
+- [uOttawa Legal Tech Lab profile](https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/legal-tech-lab)
+- [Data Science for Lawyers](http://www.datascienceforlawyers.org/)

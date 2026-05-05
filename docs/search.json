@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "This page collects the lab’s active and archived projects.\nEach project should link to:"
+  },
+  {
+    "objectID": "projects/index.html#suggested-project-types",
+    "href": "projects/index.html#suggested-project-types",
+    "title": "Projects",
+    "section": "Suggested Project Types",
+    "text": "Suggested Project Types\n\nShiny dashboard\nQuarto report\nR package\nDataset\nResearch prototype"
+  },
+  {
+    "objectID": "projects/decoding-ontario-court-appeal.html",
+    "href": "projects/decoding-ontario-court-appeal.html",
+    "title": "Decoding the Ontario Court of Appeal",
+    "section": "",
+    "text": "This project focuses on the Ontario Court of Appeal, the highest court in Ontario and a key appellate institution in Canadian law.\nIt introduces a dataset of Ontario Court of Appeal decisions from 2008 through 2021 and uses computational methods to study the court’s decision patterns, judges, and pandemic-era changes."
+  },
+  {
+    "objectID": "projects/decoding-ontario-court-appeal.html#overview",
+    "href": "projects/decoding-ontario-court-appeal.html#overview",
+    "title": "Decoding the Ontario Court of Appeal",
+    "section": "",
+    "text": "This project focuses on the Ontario Court of Appeal, the highest court in Ontario and a key appellate institution in Canadian law.\nIt introduces a dataset of Ontario Court of Appeal decisions from 2008 through 2021 and uses computational methods to study the court’s decision patterns, judges, and pandemic-era changes."
+  },
+  {
+    "objectID": "projects/decoding-ontario-court-appeal.html#outputs",
+    "href": "projects/decoding-ontario-court-appeal.html#outputs",
+    "title": "Decoding the Ontario Court of Appeal",
+    "section": "Outputs",
+    "text": "Outputs\n\nProject page at uOttawa\nRead the article\nAccess the dataset\nBrowse the interactive dashboard"
+  },
+  {
+    "objectID": "projects/decoding-ontario-court-appeal.html#publication",
+    "href": "projects/decoding-ontario-court-appeal.html#publication",
+    "title": "Decoding the Ontario Court of Appeal",
+    "section": "Publication",
+    "text": "Publication\nWolfgang Alschner and Yazhi Zheng, “Court, Judges and the Pandemic: Computational Legal Insights from the Ontario Court of Appeal Corpus 2008-2021,” Western Journal of Legal Studies 15, no. 2 (2024)."
+  },
+  {
+    "objectID": "projects/decoding-ontario-court-appeal.html#notes",
+    "href": "projects/decoding-ontario-court-appeal.html#notes",
+    "title": "Decoding the Ontario Court of Appeal",
+    "section": "Notes",
+    "text": "Notes\nThe dataset contains the full text and metadata for 12,667 Ontario Court of Appeal decisions from 2008 through 2021, extracted from the court’s website in 2022."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "The uOttawa Legal Tech Lab is an interdisciplinary research lab at the University of Ottawa. It brings together law, engineering, data science, and natural language processing to study legal systems and build legal technology tools."
+  },
+  {
+    "objectID": "about.html#what-we-build",
+    "href": "about.html#what-we-build",
+    "title": "About",
+    "section": "What We Build",
+    "text": "What We Build\n\nShiny dashboards and other interactive research tools\nQuarto reports and explainers\nR packages and reproducible workflows\nPublic datasets and documentation"
+  },
+  {
+    "objectID": "about.html#leadership",
+    "href": "about.html#leadership",
+    "title": "About",
+    "section": "Leadership",
+    "text": "Leadership\n\nLead: Dr. Wolfgang Alschner, Faculty of Law, Common Law Section\nCo-Lead: Dr. Diana Inkpen, Faculty of Engineering, School of Electrical Engineering and Computer Science"
+  },
+  {
+    "objectID": "about.html#location",
+    "href": "about.html#location",
+    "title": "About",
+    "section": "Location",
+    "text": "Location\nSimard Hall, Room 326\n60 University Private\nOttawa, ON, Canada"
+  },
+  {
+    "objectID": "about.html#online-resources",
+    "href": "about.html#online-resources",
+    "title": "About",
+    "section": "Online Resources",
+    "text": "Online Resources\n\nuOttawa Legal Tech Lab profile\nData Science for Lawyers"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "uOttawa Legal Tech Lab",
+    "section": "",
+    "text": "We conduct legal technology research and build practical tools for studying legal texts, legal institutions, and access to justice.\nBrowse projects uOttawa profile\nThe uOttawa Legal Tech Lab is an interdisciplinary collaboration between the Faculties of Law and Engineering at the University of Ottawa. Its work combines legal research, data science, natural language processing, and technology education.\nThe lab’s activities include research on legal text mining, automation of legal processes, legal technology education, partnerships with researchers and organizations, and support for student legal technology entrepreneurship."
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "uOttawa Legal Tech Lab",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\n\nDecoding the Supreme Court of Canada\nA legal data analytics project studying more than 4,000 Supreme Court of Canada decisions from 1975 through 2021.\nView project\n\n\nDecoding the Ontario Court of Appeal\nA corpus and analytics project on Ontario Court of Appeal decisions from 2008 through 2021.\nView project"
+  },
+  {
+    "objectID": "index.html#how-projects-are-organized",
+    "href": "index.html#how-projects-are-organized",
+    "title": "uOttawa Legal Tech Lab",
+    "section": "How Projects Are Organized",
+    "text": "How Projects Are Organized\nMost projects will have three parts:\n\na project page on this website,\na GitHub repository with code and documentation,\na live app, report, dataset, or other output."
+  },
+  {
+    "objectID": "index.html#useful-links",
+    "href": "index.html#useful-links",
+    "title": "uOttawa Legal Tech Lab",
+    "section": "Useful Links",
+    "text": "Useful Links\n\nuOttawa Legal Tech Lab profile\nData Science for Lawyers\nuOttawa Centre for Law, Technology and Society"
+  },
+  {
+    "objectID": "projects/decoding-supreme-court-canada.html",
+    "href": "projects/decoding-supreme-court-canada.html",
+    "title": "Decoding the Supreme Court of Canada",
+    "section": "",
+    "text": "This project studies the Supreme Court of Canada as a central institution in Canadian law and politics. It uses legal data analytics to examine more than 4,000 decisions from 1975 through 2021.\nThe work contributed to the open-access edited volume Decoding the Court: Legal Data Insights from the Supreme Court of Canada, published by Routledge in 2024."
+  },
+  {
+    "objectID": "projects/decoding-supreme-court-canada.html#overview",
+    "href": "projects/decoding-supreme-court-canada.html#overview",
+    "title": "Decoding the Supreme Court of Canada",
+    "section": "",
+    "text": "This project studies the Supreme Court of Canada as a central institution in Canadian law and politics. It uses legal data analytics to examine more than 4,000 decisions from 1975 through 2021.\nThe work contributed to the open-access edited volume Decoding the Court: Legal Data Insights from the Supreme Court of Canada, published by Routledge in 2024."
+  },
+  {
+    "objectID": "projects/decoding-supreme-court-canada.html#outputs",
+    "href": "projects/decoding-supreme-court-canada.html#outputs",
+    "title": "Decoding the Supreme Court of Canada",
+    "section": "Outputs",
+    "text": "Outputs\n\nProject page at uOttawa\nRead the book\nAccess the dataset\nBrowse the interactive dashboard"
+  },
+  {
+    "objectID": "projects/decoding-supreme-court-canada.html#team",
+    "href": "projects/decoding-supreme-court-canada.html#team",
+    "title": "Decoding the Supreme Court of Canada",
+    "section": "Team",
+    "text": "Team\nThe project is led by Carissima Mathen, Wolfgang Alschner, and Vanessa MacDonnell."
+  },
+  {
+    "objectID": "projects/decoding-supreme-court-canada.html#notes",
+    "href": "projects/decoding-supreme-court-canada.html#notes",
+    "title": "Decoding the Supreme Court of Canada",
+    "section": "Notes",
+    "text": "Notes\nThe dataset contains metadata for 4,142 Supreme Court of Canada decisions between 1975 and 2021, including information such as majority/dissent, outcome, appeal origin, word count, and subject matter."
+  }
+]

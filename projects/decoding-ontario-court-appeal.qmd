@@ -1,0 +1,31 @@
+---
+title: "Decoding the Ontario Court of Appeal"
+description: "Corpus and analytics project on Ontario Court of Appeal decisions from 2008 to 2021."
+date: 2024-07-01
+categories: [courts, dataset, dashboard, ontario]
+project-status: Published
+source-page: https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/legal-tech-lab/decoding-ontario-court-appeal
+dataset: https://borealisdata.ca
+dashboard: https://app.powerbi.com
+---
+
+## Overview
+
+This project focuses on the Ontario Court of Appeal, the highest court in Ontario and a key appellate institution in Canadian law.
+
+It introduces a dataset of Ontario Court of Appeal decisions from 2008 through 2021 and uses computational methods to study the court's decision patterns, judges, and pandemic-era changes.
+
+## Outputs
+
+- [Project page at uOttawa](https://www.uottawa.ca/faculty-law/common-law/research/centres-research-excellence/legal-tech-lab/decoding-ontario-court-appeal)
+- [Read the article](https://ojs.lib.uwo.ca/index.php/uwojls)
+- [Access the dataset](https://borealisdata.ca)
+- [Browse the interactive dashboard](https://app.powerbi.com)
+
+## Publication
+
+Wolfgang Alschner and Yazhi Zheng, "Court, Judges and the Pandemic: Computational Legal Insights from the Ontario Court of Appeal Corpus 2008-2021," *Western Journal of Legal Studies* 15, no. 2 (2024).
+
+## Notes
+
+The dataset contains the full text and metadata for 12,667 Ontario Court of Appeal decisions from 2008 through 2021, extracted from the court's website in 2022.
